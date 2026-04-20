@@ -1,0 +1,60 @@
+.about_page {
+  padding: 80px 0;
+}
+
+.about_header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.about_header h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.about_header h1 span {
+  color: var(--main-color);
+}
+
+.about_header p {
+  font-size: 18px;
+}
+
+.about_content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
+.about_item h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: var(--main-color);
+}
+
+.about_item p {
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.about_item ul {
+  list-style: none;
+}
+
+.about_item li {
+  margin-bottom: 15px;
+  font-size: 16px;
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+
+.about_item li strong {
+  color: var(--color-heading);
+}
+
+@media (max-width: 768px) {
+  .about_content {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,74 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+/* 
+  font-family: "Inter", sans-serif;
+   font-family: "DM Sans", sans-serif;
+*/
+
+/* General Style */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --main-color: #0090f0;
+  --p-color: #7b7b7b;
+  --white-color: #ffff;
+  --bg-color: #f3f3f3;
+  --color-heading: #253237;
+  --border-color: #d6d6d5;
+}
+
+body {
+  background-color: #fff;
+  font-family: "Inter", sans-serif;
+}
+
+img {
+  width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--color-heading);
+  font-family: "DM Sans", sans-serif;
+}
+
+span {
+  color: var(--main-color);
+}
+
+p {
+  color: var(--p-color);
+}
+
+input,
+button,
+select,
+textarea {
+  outline: none;
+  border: none;
+}
+
+a {
+  text-decoration: none;
+  color: var(--color-heading);
+}
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+  max-width: 1320px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    width: 95%;
+  }
+}
